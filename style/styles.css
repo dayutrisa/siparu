@@ -1,0 +1,130 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f0f0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100vh;
+    max-width: 100%;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.logo-section {
+    flex: 4;
+    background-color: #2c2c2c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.logo {
+    max-width: 100%;
+}
+
+.login-section {
+    flex: 6;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    width: 100%;
+}
+
+.login-section h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+form {
+    width: 100%;
+}
+
+.input-group {
+    position: relative;
+    margin-bottom: 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    border-radius: 15px;
+    background-color: #e0e0e0;
+    padding: 15px;
+}
+
+.input-group .icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 15px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: transparent;
+    border-radius: 5px;
+    outline: none;
+}
+
+button {
+    background-color: #333;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    align-self: center;
+}
+
+button:hover {
+    background-color: #555;
+}
+
+@media (min-width: 768px) {
+    .container {
+        flex-direction: row;
+    }
+
+    .login-section {
+        padding: 40px;
+    }
+
+    button {
+        padding: 20px 100px;
+        align-self: flex-start;
+        margin-left: 0;
+    }
+}
+
+@media (min-width: 1024px) {
+    .container {
+        height: 100vh;
+    }
+
+    .logo-section {
+        padding: 20px;
+    }
+
+    .login-section {
+        padding: 60px;
+    }
+
+    .input-group {
+        padding: 20px;
+    }
+
+    button {
+        padding: 20px 100px;
+    }
+}
